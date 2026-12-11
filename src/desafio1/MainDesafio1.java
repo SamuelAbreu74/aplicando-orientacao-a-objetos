@@ -5,6 +5,7 @@ public class MainDesafio1 {
         Pessoa pessoa1 = new Pessoa();
         Calculadora calculadora1 = new Calculadora();
         Musica musica1 = new Musica();
+        Carro carro1 = new Carro();
 
         // Printa o olá mundo!
         pessoa1.olaMundo();
@@ -31,6 +32,20 @@ public class MainDesafio1 {
         // Retorna a média das notas de avaliação
         double media = musica1.calculaMediaAvaliacoes();
         System.out.println("Média das avaliações: " + media);
+
+
+        // Inicializa os dados do carro
+        carro1.modelo = "Mitsubishi Lancer";
+        carro1.ano = 2013;
+        carro1.cor = "branco";
+
+        // Imprime a ficha técnica do carro
+        carro1.exibeFichaTecnica();
+
+        // retorna a idade do carro com base no ano atual
+        int idadeCarro = carro1.calculaIdadeCarro(2026);
+        System.out.println("Idade do carro: " + idadeCarro + " anos");
+
 
     }
 }
