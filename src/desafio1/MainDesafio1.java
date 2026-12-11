@@ -6,6 +6,7 @@ public class MainDesafio1 {
         Calculadora calculadora1 = new Calculadora();
         Musica musica1 = new Musica();
         Carro carro1 = new Carro();
+        Aluno aluno1 = new Aluno();
 
         // Printa o olá mundo!
         pessoa1.olaMundo();
@@ -45,6 +46,15 @@ public class MainDesafio1 {
         // retorna a idade do carro com base no ano atual
         int idadeCarro = carro1.calculaIdadeCarro(2026);
         System.out.println("Idade do carro: " + idadeCarro + " anos");
+
+
+
+        // Inicializa dados do aluno
+        aluno1.nome = "Samuel";
+        aluno1.idade = 20;
+
+        // Imprime as informações do aluno
+        aluno1.exibirInformacoes();
 
 
     }
