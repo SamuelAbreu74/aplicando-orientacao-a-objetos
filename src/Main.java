@@ -1,5 +1,6 @@
 import desafio2.Aluno;
 import desafio2.IdadePessoa;
+import desafio2.Livro;
 import desafio2.Produto;
 
 public class Main {
@@ -42,5 +43,20 @@ public class Main {
         System.out.println("Nota2: " + aluno2.getNota2());
         System.out.println("Nota3: " + aluno2.getNota3());
         System.out.println("Média das notas: " + String.format("%.1f", aluno2.calcularMedia()));
+
+
+//      Utilizando classe Livro
+        Livro livro1 = new Livro();
+        Livro livro2 = new Livro();
+
+        livro1.setTitulo("Como ser um programador melhor");
+        livro1.setAutor("Samuel de Abreu Moisés");
+
+        livro2.setTitulo("Sociedade do cansaço");
+        livro2.setAutor("Maria Helena");
+
+        livro1.exibirDetalhes();
+        livro2.exibirDetalhes();
+
     }
 }
