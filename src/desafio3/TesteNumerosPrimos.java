@@ -2,9 +2,11 @@ package desafio3;
 
 public class TesteNumerosPrimos {
     public static void main(String[] args) {
-        NumerosPrimos verificador =  new NumerosPrimos();
+        NumerosPrimos numerosPrimos =  new NumerosPrimos();
 
 
-        System.out.println(verificador.verificarPrimalidade(11));;
+        System.out.println(numerosPrimos.verificarPrimalidade(11));
+
+        numerosPrimos.listarPrimos(20);
     }
 }
